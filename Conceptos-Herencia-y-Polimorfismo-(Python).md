@@ -20,9 +20,10 @@ Python también soporta la herencia múltiple, donde una clase puede heredar de 
 ## ¿Qué es el polimorfismo?
 
 El polimorfismo es un principio de la OOP que permite que diferentes clases utilicen una interfaz común. En otras palabras, diferentes clases pueden implementar métodos con el mismo nombre, lo que permite usar esos métodos de manera intercambiable.
-Polimorfismo con métodos
 
-El polimorfismo se puede lograr simplemente definiendo métodos en diferentes clases con el mismo nombre. Aquí hay un ejemplo:
+### Polimorfismo con métodos
+
+El polimorfismo se puede lograr simplemente definiendo métodos en diferentes clases con el mismo nombre. Como por ejemplo:
 
 ![imagen](https://github.com/user-attachments/assets/61f4c5cf-55cf-4b8c-9027-b6cf72ae4857)
 
